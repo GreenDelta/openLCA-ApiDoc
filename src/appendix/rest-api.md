@@ -121,6 +121,12 @@ requests are `GET` requests without a request body.
 | `POST upstream-interventions-of/{envi-flow}`        | `List[UpstreamNode]`  | [Upstream trees](../results/upstream-trees/upstream-trees.md)         |
 | `POST upstream-impacts-of/{impact-category}`        | `List[UpstreamNode]`  | [Upstream trees](../results/upstream-trees/upstream-trees.md)         |
 | `POST upstream-costs-of`                            | `List[UpstreamNode]`  | [Upstream trees](../results/upstream-trees/upstream-trees.md)         |
+| `grouped-flow-results-of/{envi-flow}`               | `List[GroupValue]`    | [Grouped results](../results/grouped/grouped.md)                      |
+| `grouped-impact-results-of/{impact-category}`       | `List[GroupValue]`    | [Grouped results](../results/grouped/grouped.md)                      |
+| `grouped-cost-results`                              | `List[GroupValue]`    | [Grouped results](../results/grouped/grouped.md)                      |
+| `tag-results-of-flow/{envi-flow}`                   | `List[TagValue]`      | [Tag results](../results/tags/tags.md)                                |
+| `tag-results-of-impact/{impact-category}`           | `List[TagValue]`      | [Tag results](../results/tags/tags.md)                                |
+| `tag-results-of-costs`                              | `List[TagValue]`      | [Tag results](../results/tags/tags.md)                                |
 | `POST sankey`                                       | `SankeyGraph`         | [Sankey graphs](../results/sankey/sankey.md)                          |
 
 The upstream tree requests take the path in the upstream tree as body
@@ -150,7 +156,5 @@ The following methods of the JSON-RPC protocol have no REST endpoint:
 * `data/put/source-file`
 * `result/totality-factors` and `result/totality-factor-of`
   ([Technosphere requirements](../results/requirements/requirements.md#totality-factors))
-* the grouped results ([Grouped results](../results/grouped/grouped.md))
-* the tag results ([Tag results](../results/tags/tags.md))
 * `export/json-ld`
 * `runtime/shutdown`

@@ -9,8 +9,6 @@ calculated product system.
 | `tag-results-of-impact` | `impactCategory` | [`List[TagValue]`](https://greendelta.github.io/olca-schema/classes/TagValue.html) |
 | `tag-results-of-costs`  |                  | [`List[TagValue]`](https://greendelta.github.io/olca-schema/classes/TagValue.html) |
 
-These methods are only available via JSON-RPC.
-
 ## Intervention flows
 
 The method `tag-results-of-flow` returns the tag results of an intervention

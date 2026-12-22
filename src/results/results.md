@@ -99,9 +99,8 @@ There are a few exceptions from these rules:
 * `sankey` is a `POST` request in REST with the Sankey request as body; in
   JSON-RPC, the Sankey request is passed in the field `config`. In Python, the
   method is `Result.get_sankey_graph`.
-* The totality factors, the grouped results, and the tag results are only
-  available via JSON-RPC. The total cost values of all processes
-  (`total-cost-values`) are only available via REST.
+* The totality factors are only available via JSON-RPC. The total cost values of
+  all processes (`total-cost-values`) are only available via REST.
 
 A complete list of the REST endpoints is given in the [REST API
 reference](../appendix/rest-api.md).

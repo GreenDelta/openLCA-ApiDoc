@@ -10,8 +10,6 @@ the results are aggregated.
 | `grouped-impact-results-of` | `impactCategory` | [`List[GroupValue]`](https://greendelta.github.io/olca-schema/classes/GroupValue.html) |
 | `grouped-cost-results`      |                  | [`List[GroupValue]`](https://greendelta.github.io/olca-schema/classes/GroupValue.html) |
 
-These methods are only available via JSON-RPC.
-
 ## Intervention flows
 
 The method `grouped-flow-results-of` returns the grouped results of an
