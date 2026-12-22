@@ -20,7 +20,7 @@ results](../process-totals/process-totals.md).
 | `flow-intensity-of`     | `enviFlow`, `techFlow`       | [`EnviFlowValue`](https://greendelta.github.io/olca-schema/classes/EnviFlowValue.html)       | \\(M[i, j]\\)           |
 | `impact-intensities-of` | `techFlow`                   | [`List[ImpactValue]`](https://greendelta.github.io/olca-schema/classes/ImpactValue.html)     | \\(N[:, j]\\)           |
 | `impact-intensity-of`   | `impactCategory`, `techFlow` | [`ImpactValue`](https://greendelta.github.io/olca-schema/classes/ImpactValue.html)           | \\(N[k, j]\\)           |
-| `cost-intensities-of`   | `techFlow`                   | `number`                                                                                     | \\(q^T A^{-1}[:, j]\\)  |
+| `cost-intensities-of`   | `techFlow`                   | [`CostValue`](https://greendelta.github.io/olca-schema/classes/CostValue.html)               | \\(q^T A^{-1}[:, j]\\)  |
 
 ## Intervention flows
 
@@ -60,8 +60,8 @@ server is running on port `8080`:
 ## Costs
 
 The method `cost-intensities-of` returns the life cycle costs related to one
-unit of the technosphere flow \\(j\\). Via JSON-RPC, the value is returned as
-plain number:
+unit of the technosphere flow \\(j\\). The returned value contains the reference
+currency of the database:
 
 $$
 q^T A^{-1}[:, j]

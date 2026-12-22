@@ -13,7 +13,7 @@ factor](../requirements/requirements.md#totality-factors) \\(tf_j\\).
 | `total-intervention-of`  | `enviFlow`, `techFlow`       | [`EnviFlowValue`](https://greendelta.github.io/olca-schema/classes/EnviFlowValue.html)       | \\(M[i, j] \ tf_j\\)           |
 | `total-impacts-of`       | `techFlow`                   | [`List[ImpactValue]`](https://greendelta.github.io/olca-schema/classes/ImpactValue.html)     | \\(N[:, j] \ tf_j\\)           |
 | `total-impact-of`        | `impactCategory`, `techFlow` | [`ImpactValue`](https://greendelta.github.io/olca-schema/classes/ImpactValue.html)           | \\(N[k, j] \ tf_j\\)           |
-| `total-costs-of`         | `techFlow`                   | `number`                                                                                     | \\(q^T A^{-1}[:, j] \ tf_j\\)  |
+| `total-costs-of`         | `techFlow`                   | [`CostValue`](https://greendelta.github.io/olca-schema/classes/CostValue.html)               | \\(q^T A^{-1}[:, j] \ tf_j\\)  |
 | `total-cost-values`¹     |                              | [`List[TechFlowValue]`](https://greendelta.github.io/olca-schema/classes/TechFlowValue.html) | \\(q^T A^{-1} diag(tf)\\)    |
 
 ¹ only available via REST
@@ -44,6 +44,6 @@ server is running on port `8080`:
 ## Costs
 
 The method `total-costs-of` returns the total life cycle costs of a technosphere
-flow \\(j\\). Via JSON-RPC, the value is returned as plain number. Via REST,
-the method `total-cost-values` returns the total life cycle costs of all
-technosphere flows.
+flow \\(j\\). The returned value contains the reference currency of the database.
+Via REST, the method `total-cost-values` returns the total life cycle costs of
+all technosphere flows.

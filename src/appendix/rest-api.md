@@ -102,17 +102,17 @@ requests are `GET` requests without a request body.
 | `direct-impacts-of/{tech-flow}`                     | `List[ImpactValue]`   | [Direct contributions](../results/direct/direct.md)                   |
 | `direct-impact-of/{impact-category}/{tech-flow}`    | `ImpactValue`         | [Direct contributions](../results/direct/direct.md)                   |
 | `cost-contributions`                                | `List[TechFlowValue]` | [Direct contributions](../results/direct/direct.md)                   |
-| `direct-costs-of/{tech-flow}`                       | `number`              | [Direct contributions](../results/direct/direct.md)                   |
+| `direct-costs-of/{tech-flow}`                       | `CostValue`           | [Direct contributions](../results/direct/direct.md)                   |
 | `flow-intensities-of/{tech-flow}`                   | `List[EnviFlowValue]` | [Intensities](../results/intensities/intensities.md)                  |
 | `flow-intensity-of/{envi-flow}/{tech-flow}`         | `EnviFlowValue`       | [Intensities](../results/intensities/intensities.md)                  |
 | `impact-intensities-of/{tech-flow}`                 | `List[ImpactValue]`   | [Intensities](../results/intensities/intensities.md)                  |
 | `impact-intensity-of/{impact-category}/{tech-flow}` | `ImpactValue`         | [Intensities](../results/intensities/intensities.md)                  |
-| `cost-intensities-of/{tech-flow}`                   | `number`              | [Intensities](../results/intensities/intensities.md)                  |
+| `cost-intensities-of/{tech-flow}`                   | `CostValue`           | [Intensities](../results/intensities/intensities.md)                  |
 | `total-interventions-of/{tech-flow}`                | `List[EnviFlowValue]` | [Total process results](../results/process-totals/process-totals.md)  |
 | `total-intervention-of/{envi-flow}/{tech-flow}`     | `EnviFlowValue`       | [Total process results](../results/process-totals/process-totals.md)  |
 | `total-impacts-of/{tech-flow}`                      | `List[ImpactValue]`   | [Total process results](../results/process-totals/process-totals.md)  |
 | `total-impact-of/{impact-category}/{tech-flow}`     | `ImpactValue`         | [Total process results](../results/process-totals/process-totals.md)  |
-| `total-costs-of/{tech-flow}`                        | `number`              | [Total process results](../results/process-totals/process-totals.md)  |
+| `total-costs-of/{tech-flow}`                        | `CostValue`           | [Total process results](../results/process-totals/process-totals.md)  |
 | `total-cost-values`                                 | `List[TechFlowValue]` | [Total process results](../results/process-totals/process-totals.md)  |
 | `impact-factors-of/{impact-category}`               | `List[EnviFlowValue]` | [Impact factors](../results/impact-factors/impact-factors.md)         |
 | `impact-factor-of/{impact-category}/{envi-flow}`    | `EnviFlowValue`       | [Impact factors](../results/impact-factors/impact-factors.md)         |
