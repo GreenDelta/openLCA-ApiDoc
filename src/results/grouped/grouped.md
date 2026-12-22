@@ -26,6 +26,18 @@ the reference process of the product system:
 
 Thus, the results of all groups sum up to the total result of the product system.
 
+## Returned groups
+
+The methods return a value for each group with at least one process in the
+calculated system, also when the value is `0`. Thus, the same groups are
+returned for all intervention flows, impact categories, and costs of a result.
+Groups that are defined in the product system but that have no process in the
+calculated system are not returned: there is a difference between a group with a
+result of `0` and a group for which nothing was calculated. The names of all
+defined groups are available in the `analysisGroups` of the product system.
+
+If no analysis groups are used in the product system, an empty list is returned.
+
 ## Intervention flows
 
 The method `grouped-flow-results-of` returns the grouped results of an
