@@ -9,7 +9,7 @@ the same search that openLCA runs before a data set is deleted.
 
 | JSON-RPC | REST | Parameters | Returns |
 | -------- | ---- | ---------- | ------- |
-| `data/get/usage` | – | `@type`, `@id` | [`List[Ref]`](https://greendelta.github.io/olca-schema/classes/Ref.html) |
+| `data/get/usage` | `GET data/{type}/{id}/usage` | `@type`, `@id` | [`List[Ref]`](https://greendelta.github.io/olca-schema/classes/Ref.html) |
 
 ## Try it
 

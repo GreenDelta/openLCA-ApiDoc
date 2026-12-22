@@ -12,6 +12,7 @@
   - [Get providers](data/get_providers/get_providers.md)
   - [Get providers for flow](data/get_providers_for_flow/get_providers_for_flow.md)
   - [Insert or update a data set](data/put/put.md)
+  - [Upload a source file](data/put_source_file/put_source_file.md)
   - [Create a product system](data/create-system/create-system.md)
   - [Delete a data set](data/delete/delete.md)
 - [Calculation and results](results/results.md)

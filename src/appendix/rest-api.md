@@ -54,9 +54,11 @@ The server also accepts the singular forms of these path segments (e.g.
 | `GET data/{type}/name/{name}`                         |                              | `{type}`          | [Get by name](../data/get_by_name/get_by_name.md)                  |
 | `GET data/{type}/{id}/info`                           |                              | `Ref`             | [Get descriptor](../data/get_descriptor/get_descriptor.md)         |
 | `GET data/{type}/{id}/parameters`                     |                              | `List[Parameter]` or `List[ParameterRedef]` | [Get parameters](../data/get_parameters/get_parameters.md) |
+| `GET data/{type}/{id}/usage`                          |                              | `List[Ref]`       | [Get usage](../data/get_usage/get_usage.md)                        |
 | `GET data/providers`                                  |                              | `List[TechFlow]`  | [Get providers](../data/get_providers/get_providers.md)            |
 | `GET data/providers/{id}`                             |                              | `List[TechFlow]`  | [Get providers for flow](../data/get_providers_for_flow/get_providers_for_flow.md) |
 | `PUT data/{type}`                                     | the data set                 | `Ref`             | [Insert or update](../data/put/put.md)                             |
+| `POST data/put-source-file`                           | `{source: Ref, file: {name, content}}` | `"ok"`            | [Upload a source file](../data/put_source_file/put_source_file.md) |
 | `POST data/create-system`                             | `{process: Ref, config: LinkingConfig}` | `Ref`  | [Create a product system](../data/create-system/create-system.md)  |
 | `DELETE data/{type}/{id}`                             |                              | `Ref`             | [Delete a data set](../data/delete/delete.md)                      |
 
@@ -152,8 +154,6 @@ the following routes. They should not be used anymore:
 
 The following methods of the JSON-RPC protocol have no REST endpoint:
 
-* `data/get/usage` ([Get usage](../data/get_usage/get_usage.md))
-* `data/put/source-file`
 * `result/totality-factors` and `result/totality-factor-of`
   ([Technosphere requirements](../results/requirements/requirements.md#totality-factors))
 * `export/json-ld`
